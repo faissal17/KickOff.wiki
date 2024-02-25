@@ -1,39 +1,45 @@
-├── assets:
-│   ├── icons:
-│   |── images: (folder containing images)
-├── components:
-│   ├── common:
-│   │   ├── JS_CustomButton.js
-│   │   ├── JS_CustomCarousel.js
-│   │   ├── JS_CustomNavbar.js
-│   │   └── JS_CustomSearch.js
-│   └── screens:
-│       ├── JS_HomeScreen.js
-│       ├── JS_LandingPage.js
-│       ├── JS_MatchDetail.js
-│       ├── JS_MatchScreen.js
-│       ├── JS_PlayerDetail.js
-│       └── JS_PlayerScreen.js
-├── navigation:
-│   └── JS_AppNavigator.js
-├── service:
-│   └── JS_Api.js
-├── styles:
-│   └── JS_globalStyle.js
-└── test:
-    └── MatchScreen.test.js
-├── .dockerignore
-├── .gitignore
-├── app.json
-├── babel.config.js
-├── Dockerfile
-├── jest.config.js
-├── package-lock.json
-├── package.json
-├── README.md
-
-
 # Project Structure
+
+- **assets**
+  - icons
+  - images (folder containing images)
+
+- **components**
+  - **common**
+    - JS_CustomButton.js
+    - JS_CustomCarousel.js
+    - JS_CustomNavbar.js
+    - JS_CustomSearch.js
+  - **screens**
+    - JS_HomeScreen.js
+    - JS_LandingPage.js
+    - JS_MatchDetail.js
+    - JS_MatchScreen.js
+    - JS_PlayerDetail.js
+    - JS_PlayerScreen.js
+
+- **navigation**
+  - JS_AppNavigator.js
+
+- **service**
+  - JS_Api.js
+
+- **styles**
+  - JS_globalStyle.js
+
+- **test**
+  - MatchScreen.test.js
+
+- .dockerignore
+- .gitignore
+- app.json
+- babel.config.js
+- Dockerfile
+- jest.config.js
+- package-lock.json
+- package.json
+- README.md
+
 
 Here is an overview of the project structure:
 
